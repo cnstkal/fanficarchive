@@ -25,6 +25,14 @@
   .review-preview{padding:0;background:transparent;border:0;gap:0}.review-preview-button{width:100%;display:flex;flex-direction:column;gap:8px;padding:13px 15px;border:1px solid var(--line);border-radius:12px;background:#fff;text-align:left;color:var(--ink);font:inherit;cursor:pointer;transition:border-color .15s,background .15s}.review-preview-button:hover{border-color:#C9D5FA;background:#FCFCFF}.review-preview-top{display:flex;align-items:center;justify-content:space-between;gap:10px}.review-preview-title{font-size:15px;font-weight:700}.review-preview-meta{font-size:13px;color:var(--ink-soft)}.review-preview-body{font-size:15px;line-height:1.65;color:#555;white-space:pre-wrap;overflow-wrap:anywhere}.review-preview-body.empty{color:#9A9A9A}.review-preview-stars{font-size:15px;letter-spacing:2px;color:#F0B429}.review-preview-stars:has(+ *){color:#F0B429}.review-editor{display:flex;flex-direction:column;gap:12px;padding:16px;background:#F8F9FC;border:1px solid var(--line);border-radius:12px}.review-editor[hidden],.review-preview-button[hidden]{display:none}.review-editor .review-area textarea{min-height:96px;font-size:15px;line-height:1.6}.review-editor-actions{display:flex;justify-content:flex-end;gap:8px}.review-cancel{padding:9px 12px;border:1px solid var(--line);border-radius:8px;background:#fff;color:var(--ink-soft);font:600 12px inherit;cursor:pointer}
   .reading-filter{display:flex;gap:6px;margin:-14px 0 24px;flex-wrap:wrap}.reading-filter button{padding:7px 12px;border:1px solid var(--line);border-radius:999px;background:transparent;color:var(--ink-soft);font:13px inherit;cursor:pointer}.reading-filter button.active{background:var(--ink);border-color:var(--ink);color:#fff}
   @media(max-width:600px){.wrap{padding:36px 16px 100px}h1{font-size:22px}.add-form{grid-template-columns:1fr}.extra-row{grid-template-columns:1fr}}
+
+  /* 리뷰 미리보기 영역 컴팩트화 */
+  .review-preview-button{gap:5px;padding:9px 12px}
+  .review-preview-title{font-size:14px}
+  .review-preview-meta{font-size:11px}
+  .review-preview-body{font-size:13px;line-height:1.45}
+  .review-preview-body.empty{padding:0;text-align:left}
+  .review-preview-stars{font-size:13px;letter-spacing:1px;line-height:1.2}
 </style>
 </head>
 <body>
